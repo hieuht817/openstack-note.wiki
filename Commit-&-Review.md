@@ -29,9 +29,12 @@ https://wiki.openstack.org/wiki/OpenStack_Upstream_Institute
 1. Bug fixing
 - status: [confirmed, triaged](https://bugs.launchpad.net/openstack/+bugs?orderby=-importance&search=Search&field.status:list=CONFIRMED&field.status:list=TRIAGED)
 - should contain tips for fixing
-  - 
+- fix: self-assign, "In progress", branch the code, implement, fix, propose
+- [low-hanging-fruit](https://bugs.launchpad.net/openstack/+bugs?orderby=-importance&search=Search&field.status:list=NEW&field.status:list=CONFIRMED&field.status:list=TRIAGED&field.tag=low-hanging-fruit)
 
 2. Housekeeping
+
+
 3. Feature development
 4. Reviewing
 5. CLA
