@@ -33,9 +33,20 @@ https://wiki.openstack.org/wiki/OpenStack_Upstream_Institute
 - [low-hanging-fruit](https://bugs.launchpad.net/openstack/+bugs?orderby=-importance&search=Search&field.status:list=NEW&field.status:list=CONFIRMED&field.status:list=TRIAGED&field.tag=low-hanging-fruit)
 
 2. Housekeeping
-
+- always-ongoing efforts:
+  - increasing comments
+  - pylint
+  - code coverage
+  - check CI result: [code quality, test coverage](https://wiki.openstack.org/wiki/User_talk:P%C3%A9ter_Heged%C5%B1s)
 
 3. Feature development
+- 6 months cycle
+- Tracking = [Blueprints](https://wiki.openstack.org/wiki/Blueprints)
+  - Design
+  - Implementation
+- Design Summit: https://wiki.openstack.org/wiki/Design_Summit
+- Propose before **final feature milestone**
+
 4. Reviewing
 5. CLA
 
