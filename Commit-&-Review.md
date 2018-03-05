@@ -44,15 +44,22 @@ https://wiki.openstack.org/wiki/OpenStack_Upstream_Institute
 - Tracking = [Blueprints](https://wiki.openstack.org/wiki/Blueprints)
   - Design
   - Implementation
-- Design Summit: https://wiki.openstack.org/wiki/Design_Summit
+- Design Summit (PTG): https://wiki.openstack.org/wiki/Design_Summit
 - Propose before **final feature milestone**
 
 4. Reviewing
+- [Code Review checklist](http://docs.openstack.org/infra/manual/developers.html#code-review)
+- [Nova guidelines](http://docs.openstack.org/developer/nova/code-review.html)
+- What community care
+- code base
+
 5. CLA
 
 ## Tester
 1. Testing
 2. Triaging bugs
+- prioritizing
+- confirming
 
 ## Doc
 
