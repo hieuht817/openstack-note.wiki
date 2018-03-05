@@ -62,4 +62,8 @@ https://wiki.openstack.org/wiki/OpenStack_Upstream_Institute
 - confirming
 
 ## Doc
-
+- admin doc (openstack-manuals project)
+- dev doc (individual project)
+- https://docs.openstack.org/doc-contrib-guide/index.html
+- https://docs.openstack.org/doc-contrib-guide/quickstart/first-timers.html
+- doc bug: https://bugs.launchpad.net/openstack/+bugs?field.tag=documentation
