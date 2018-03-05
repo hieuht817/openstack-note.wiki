@@ -1,4 +1,12 @@
+# Openstack Contribution
+
 ref: https://wiki.openstack.org/wiki/How_To_Contribute
+
+## Building Cloud
+- official doc: deployers, operations professionals
+- commend & edit & log bug
+- https://wiki.openstack.org/wiki/Documentation/HowTo
+- http://lists.openstack.org/pipermail/openstack-operators/
 
 ## Communication
 Subscribe to our mailing lists
@@ -10,7 +18,19 @@ OpenStack University covers the team and activities around the upstream collabor
 https://wiki.openstack.org/wiki/OpenStack_Upstream_Institute
 
 ## Developer
+- http://lists.openstack.org/pipermail/openstack-dev/
+- #openstack-dev
+- Team Guide: http://docs.openstack.org/project-team-guide/
+- Dev Guide (Infra): http://docs.openstack.org/infra/manual/developers.html
+- [Blueprints](https://wiki.openstack.org/wiki/Blueprints) and [Bugs](https://wiki.openstack.org/wiki/Bugs)
+- [Gerrit](http://docs.openstack.org/infra/manual/developers.html#development-workflow)
+- [Review](http://docs.openstack.org/infra/manual/developers.html#code-review)
+
 1. Bug fixing
+- status: [confirmed, triaged](https://bugs.launchpad.net/openstack/+bugs?orderby=-importance&search=Search&field.status:list=CONFIRMED&field.status:list=TRIAGED)
+- should contain tips for fixing
+  - 
+
 2. Housekeeping
 3. Feature development
 4. Reviewing
